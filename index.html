@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio | Prajeet Khatri</title>
+    <meta name="description" content="Portfolio website of John Doe, a Computer Science student passionate about web development.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Prajeet<span>Khatri</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="burger" id="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero section">
+        <div class="hero-content">
+            <h2 class="animate-up">Hello, I'm</h2>
+            <h1 class="animate-up delay-1">Prajeet Khatri</h1>
+            <p class="animate-up delay-2">A passionate Computer Science student and Frontend Developer building beautiful, interactive web experiences.</p>
+            <div class="cta-buttons animate-up delay-3">
+                <a href="#portfolio" class="btn primary">View My Work</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-image animate-fade">
+            <div class="image-wrapper">
+                <img src="assets/profile_pic.jpeg" alt="John Doe - Student Developer">
+            </div>
+            <div class="glow-bg"></div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="section-title fade-in-scroll">
+            <h2>About <span>Me</span></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text fade-in-scroll">
+                <p>I am a third-year Computer Science student with a strong focus on UI/UX and web engineering. I love transforming complex problems into simple, beautiful, and intuitive designs.</p>
+                <div class="skills">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Figma</span>
+                </div>
+            </div>
+            <div class="about-stats fade-in-scroll delay-1">
+                <div class="stat-box">
+                    <h3>3+</h3>
+                    <p>Years of Study</p>
+                </div>
+                <div class="stat-box">
+                    <h3>15+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-box">
+                    <h3>100%</h3>
+                    <p>Passion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="section-title fade-in-scroll">
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="project-card fade-in-scroll">
+                <div class="project-image">
+                    <img src="assets/project1.png" alt="Analytics Dashboard UI">
+                </div>
+                <div class="project-info">
+                    <h3>Velocity Analytics</h3>
+                    <p>A sleek dark-mode dashboard for visualizing user data with dynamic chart integrations.</p>
+                    <div class="project-tags">
+                        <span>React</span><span>Chart.js</span><span>CSS Grid</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card fade-in-scroll delay-1">
+                <div class="project-image">
+                    <img src="assets/project2.png" alt="Fitness App UI">
+                </div>
+                <div class="project-info">
+                    <h3>Pulse Fitness Tracker</h3>
+                    <p>Mobile web application that tracks your daily progress and workout stats in real-time.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>HTML5/CSS3</span><span>Firebase</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card fade-in-scroll delay-2">
+                <div class="project-image">
+                    <img src="assets/project3.png" alt="E-Commerce Landing Page">
+                </div>
+                <div class="project-info">
+                    <h3>Lumina E-Commerce</h3>
+                    <p>A futuristic product landing page featuring high-performance animations and glassmorphism.</p>
+                    <div class="project-tags">
+                        <span>Vanilla JS</span><span>GSAP</span><span>SCSS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-title fade-in-scroll">
+            <h2>Get In <span>Touch</span></h2>
+        </div>
+        <div class="contact-container fade-in-scroll">
+            <p>I'm currently looking for internship opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="btn primary submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 John Doe. Built with purely HTML, CSS, and JS.</p>
+        <div class="social-links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
